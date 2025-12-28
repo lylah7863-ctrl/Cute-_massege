@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>روزت مبارک! ❤</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #fce4ec 0%, #f3e5f5 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            direction: rtl;
+        }
+        
+        .message-container {
+            background-color: white;
+            border-radius: 25px;
+            padding: 40px;
+            max-width: 600px;
+            width: 100%;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            border: 3px solid #f8bbd0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hearts {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            font-size: 24px;
+            color: #e91e63;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        h1 {
+            color: #d81b60;
+            font-size: 28px;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+        
+        .birthday-text {
+            background: linear-gradient(45deg, #ff4081, #e91e63);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-size: 32px;
+            font-weight: bold;
+            margin: 20px 0;
+            text-align: center;
+        }
+        
+        .message-box {
+            background-color: #fff9fc;
+            border: 2px dashed #f48fb1;
+            border-radius: 20px;
+            padding: 30px;
+            margin: 25px 0;
+            line-height: 1.8;
+            font-size: 18px;
+            color: #4a148c;
+            text-align: justify;
+        }
+        
+        .signature {
+            text-align: left;
+            margin-top: 20px;
+            font-style: italic;
+            color: #880e4f;
+            font-size: 16px;
+        }
+        
+        .decoration {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 30px;
+        }
+        
+        .decoration span {
+            font-size: 30px;
+            animation: bounce 2s infinite;
+        }
+        
+        .decoration span:nth-child(1) { animation-delay: 0s; color: #ff4081; }
+        .decoration span:nth-child(2) { animation-delay: 0.2s; color: #e91e63; }
+        .decoration span:nth-child(3) { animation-delay: 0.4s; color: #c2185b; }
+        .decoration span:nth-child(4) { animation-delay: 0.6s; color: #ad1457; }
+        
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 25px;
+            color: #ab47bc;
+            font-size: 14px;
+        }
+        
+        @media (max-width: 600px) {
+            .message-container {
+                padding: 25px;
+            }
+            
+            h1 {
+                font-size: 24px;
+            }
+            
+            .message-box {
+                font-size: 16px;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="message-container">
+        <div class="hearts">❤❤❤</div>
+        
+        <div class="header">
+            <h1>✨ یک پیام ویژه برای تو ✨</h1>
+        </div>
+        
+        <div class="birthday-text">🎂 روزت مبارک! 🎂</div>
+        
+        <div class="message-box">
+            <p>چون تو بهم گفتی اذیتت کنم دارم انجام میدم...</p>
+            <p>میدونی که من بچه خوبیم 🤗</p>
+            <p>می‌دونم دوستم داری ❤</p>
+            <p>منم همینطور ولی تو بیشتر دوسم داری 😉</p>
+        </div>
+        
+        <div class="signature">
+            با تمام وجودت دوست داشته بشی! 💕
+        </div>
+        
+        <div class="decoration">
+            <span>🎀</span>
+            <span>🌸</span>
+            <span>💝</span>
+            <span>🎁</span>
+        </div>
+        
+        <div class="footer">
+            این پیام با عشق برای تو طراحی شده است
+        </div>
+    </div>
+    
+    <script>
+        // افکت پریدن قلب‌ها
+        const hearts = document.querySelector('.hearts');
+        setInterval(() => {
+            hearts.innerHTML = '❤❤❤';
+            setTimeout(() => {
+                hearts.innerHTML = '💖💖💖';
+            }, 300);
+        }, 1000);
+        
+        // افکت تایپ برای متن
+        const messageBox = document.querySelector('.message-box p');
+        const originalText = messageBox.textContent;
+        messageBox.textContent = '';
+        
+        let i = 0;
+        function typeWriter() {
+            if (i < originalText.length) {
+                messageBox.textContent += originalText.charAt(i);
+                i++;
+                setTimeout(typeWriter, 50);
+            }
+        }
+        
+        // شروع تایپ پس از 1 ثانیه
+        setTimeout(typeWriter, 1000);
+    </script>
+</body>
+  </html>
